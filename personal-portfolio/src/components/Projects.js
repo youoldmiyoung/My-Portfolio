@@ -69,7 +69,7 @@ export const Projects = () => {
                         style={{
                           display: "flex",
                           justifyContent: "center",
-                          alignItems: "flex-start", // change to "center" if you want vertical centering too
+                          alignItems: "flex-start", 
                           width: "100%",
                           paddingTop: "2rem"
                         }}
@@ -87,7 +87,44 @@ export const Projects = () => {
                       </div>
                     </Tab.Pane>
                     <Tab.Pane eventKey="third">
-                      <p>XOXO 456.</p>
+                      <div
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                          width: "100%",
+                          paddingTop: "2rem"
+                        }}
+                      >
+                        <div
+                          style={{
+                            width: "100%",
+                            display: "flex",
+                            justifyContent: "center",
+                            alignItems: "center",
+                            paddingTop: "2rem",
+                          }}
+                        >
+                          <iframe
+                            src="/projects/pacman/index.html"
+                            title="Pacman"
+                            tabIndex={0}
+                            scrolling="no"
+                            style={{
+                              width: "100%",
+                              maxWidth: "800px",
+                              height: "700px",
+                              border: "none",
+                              borderRadius: "12px",
+                              overflow: "hidden",
+                              display: "block",
+                              margin: "0 auto",
+                            }}
+                          />
+                        </div>
+
+                        
+                      </div>
                     </Tab.Pane>
                   </Tab.Content>
                 </Tab.Container>

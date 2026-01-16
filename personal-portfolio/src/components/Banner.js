@@ -56,7 +56,7 @@ export const Banner = () => {
               {({ isVisible }) =>
               <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
                 <span className="tagline">Welcome to my Portfolio</span>
-                <h1>{`Hi! I'm Mi-Young`} <span className="txt-rotate" dataPeriod="1000" data-rotate='[ "Software Engineer" ]'><span className="wrap">{text}</span></span></h1>
+                <h1>{`Hi! I'm Mi-Young,`} <span className="txt-rotate" dataPeriod="1000" data-rotate='[ "Software Engineer" ]'><span className="wrap">{text}</span></span></h1>
                   <p>Hello! I'm Mi-Young Gayle, a Software Engineering student with a passion for turning ideas into working software. I enjoy building thoughtful, reliable applications, whether that’s designing backend logic, working with APIs, or crafting intuitive user experiences. I’m driven by curiosity, growth, and creating things that actually work.</p>
               </div>}
             </TrackVisibility>
