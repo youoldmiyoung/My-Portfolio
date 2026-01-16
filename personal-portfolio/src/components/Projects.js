@@ -16,12 +16,12 @@ export const Projects = () => {
       imgUrl: projImg1,
     },
     {
-      title: "Banking App",
+      title: "Movie API App",
       description: "Design & Development",
       imgUrl: projImg2,
     },
     {
-      title: "Third Project",
+      title: "Automated Plant Watering System",
       description: "Design & Development",
       imgUrl: projImg3,
     }
