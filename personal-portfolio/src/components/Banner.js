@@ -11,11 +11,10 @@ export const Banner = () => {
   const [delta, setDelta] = useState(300 - Math.random() * 100);
   const [, setIndex] = useState(1);
 
-
   const tick = useCallback(() => {
-    
     const toRotate = ["Software Engineer"];
     const period = 2000;
+
     const i = loopNum % toRotate.length;
     const fullText = toRotate[i];
     const updatedText = isDeleting
@@ -34,13 +33,13 @@ export const Banner = () => {
       setDelta(period);
     } else if (isDeleting && updatedText === "") {
       setIsDeleting(false);
-      setLoopNum((prev) => prev + 1); // ✅ avoids stale loopNum
+      setLoopNum((prev) => prev + 1);
       setIndex(1);
       setDelta(500);
     } else {
       setIndex((prevIndex) => prevIndex + 1);
     }
-  }, [isDeleting, loopNum, text, toRotate, period, setIndex]);
+  }, [isDeleting, loopNum, text, setIndex]);
 
   useEffect(() => {
     const ticker = setInterval(tick, delta);
@@ -69,17 +68,18 @@ export const Banner = () => {
                     </span>
                   </h1>
                   <p>
-                    Hello! I'm Mi-Young Gayle, a Software Engineering student
-                    with a passion for turning ideas into working software. I
-                    enjoy building thoughtful, reliable applications, whether
-                    that’s designing backend logic, working with APIs, or
-                    crafting intuitive user experiences. I’m driven by curiosity,
-                    growth, and creating things that actually work.
+                    Hello! I'm Mi-Young Gayle, a Software Engineering student with a
+                    passion for turning ideas into working software. I enjoy building
+                    thoughtful, reliable applications, whether that’s designing backend
+                    logic, working with APIs, or crafting intuitive user experiences.
+                    I’m driven by curiosity, growth, and creating things that actually
+                    work.
                   </p>
                 </div>
               )}
             </TrackVisibility>
           </Col>
+
           <Col xs={12} md={6} xl={5}>
             <TrackVisibility>
               {({ isVisible }) => (
