@@ -92,7 +92,7 @@ export const Banner = () => {
             </TrackVisibility>
           </Col>
         </Row>
-      </Container>
+      </Container> 
     </section>
   );
 };
