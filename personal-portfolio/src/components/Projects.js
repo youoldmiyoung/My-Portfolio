@@ -17,15 +17,15 @@ export const Projects = () => {
       title: "Task Manager",
       description: "Java/FX Design & Development",
       imgUrl: projImg1,
-      githubUrl: "https://github.com/youoldmiyoung/TaskApp",     // <TODO
-      youtubeUrl: "https://youtu.be/7dYxwStFKb4" // TODO 
+      githubUrl: "https://github.com/youoldmiyoung/TaskApp",     
+      youtubeUrl: "https://youtu.be/7dYxwStFKb4" 
     },
     {
       title: "Recipe Aggregator",
       description: "Full Stack Design & Development",
       imgUrl: projImg2,
-      githubUrl: "https://github.com/youoldmiyoung/Recipe-Collection",// TODO 
-      websiteUrl: "https://your-live-site.com"// TODO 
+      githubUrl: "https://github.com/youoldmiyoung/Recipe-Collection",
+      websiteUrl: "https://youoldmiyoung.github.io/Recipe-Website/index.html" 
     },
     {
       title: "Automated Plant Watering System",
