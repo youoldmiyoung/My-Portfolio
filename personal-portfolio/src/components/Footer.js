@@ -17,7 +17,7 @@ export const Footer = () => {
             <div className="social-icon">
               <a href="https://www.github.com/in/youoldmiyoung" target="_blank" rel="noopener noreferrer"><img src={githubicon} alt="Icon" /></a>
               <a href="https://instagram.com/miga.exe" target="_blank" rel="noopener noreferrer"><img src={instagramicon} alt="Icon" /></a>
-              <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer"><img src={githubicon} alt="Icon" /></a>
+              <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer"><img src={linkedinicon} alt="Icon" /></a>
             </div>
             <p>Copyright 2025. All Rights Reserved</p>
           </Col>

@@ -24,7 +24,7 @@ export const Projects = () => {
       title: "Recipe Aggregator",
       description: "Full Stack Design & Development",
       imgUrl: projImg2,
-      githubUrl: "https://github.com/YOURNAME/YOURREPO",// TODO 
+      githubUrl: "https://github.com/youoldmiyoung/Recipe-Collection",// TODO 
       websiteUrl: "https://your-live-site.com"// TODO 
     },
     {
@@ -60,7 +60,7 @@ export const Projects = () => {
               {({ isVisible }) => (
                 <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
                   <h2>Projects</h2>
-                  <p>xoxo Welcome to my projects tab, where you'll find all the fun things I've been working on.</p>
+                  <p>Welcome to my projects tab, where you'll find all the fun things I've been working on in my free time.</p>
 
                   <Tab.Container id="projects-tabs" defaultActiveKey="first">
                     <Nav
