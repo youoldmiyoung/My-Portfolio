@@ -11,10 +11,11 @@ export const Banner = () => {
   const [delta, setDelta] = useState(300 - Math.random() * 100);
   const [, setIndex] = useState(1);
 
-  const toRotate = ["Software Engineer"];
-  const period = 2000;
 
   const tick = useCallback(() => {
+    
+    const toRotate = ["Software Engineer"];
+    const period = 2000;
     const i = loopNum % toRotate.length;
     const fullText = toRotate[i];
     const updatedText = isDeleting

@@ -36,19 +36,19 @@ export const Skills = () => {
                         <p>Here are a few of the skills I've been cultivating.</p>
                         <Carousel responsive={responsive} infinite={true} className="owl-carousel owl-theme skill-slider">
                             <div className="item">
-                                <img src={meter1} />
+                                <img src={meter1} alt="pic"/>
                                 <h5>Object Oriented Programming</h5>
                             </div>
                             <div className="item">
-                                <img src={meter2} />
+                                <img src={meter2} alt="pic"/>
                                 <h5>Front End Development</h5>
                             </div>
                             <div className="item">
-                                <img src={meter3} />
+                                <img src={meter3} alt="pic"/>
                                 <h5>Embedded Systems Programming</h5>
                             </div>
                             <div className="item">
-                                <img src={meter1}/>
+                                <img src={meter1} alt="pic"/>
                                 <h5>Backend Development</h5>
                             </div>
                         </Carousel>
@@ -56,7 +56,7 @@ export const Skills = () => {
                 </div>
             </div>
         </div>
-        <img className="background-image-left" src={colorSharp} />
+        <img className="background-image-left" src={colorSharp} alt="pic"/>
     </section>
   )
 }
