@@ -14,7 +14,9 @@ export const ProjectCard = ({ title, description, imgUrl, onClick }) => {
         }}
         style={{ cursor: onClick ? "pointer" : "default" }}
       >
-        <img src={imgUrl} alt={title} />
+        <div className="project-img-wrapper">
+          <img src={imgUrl} alt={title} />
+        </div>
         <div className="proj-txtx">
           <h4>{title}</h4>
           <span>{description}</span>
